@@ -32,6 +32,8 @@ The second method: You can open its feed into a readers view by selecting the
 article, and then pressing `ENTER`. From this screen you can scroll back `[ [`
 or forwarding `] ]` and press `g o` to open an article in your default browser.
 
+# Tags and searching
+
 Tags in elfeed can be seen in the far right, in grey font. Tags are inherited by
 your org headers and you can add tags to your search. First go back to the main
 elfeed screen with the list of your articles. Then press `s` to begin filters.
