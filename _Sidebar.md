@@ -1,2 +1,2 @@
-[Home](./)  
-[Elfeed](./Elfeed)
+[**Home**](./)  
+[**Elfeed**](./Elfeed)
