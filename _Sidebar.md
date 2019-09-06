@@ -1,2 +1,0 @@
-* [Home](./)
-* [Elfeed](./Elfeed.md)
