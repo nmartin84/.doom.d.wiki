@@ -1,2 +1,2 @@
-[Home](./)
-[Elfeed](./Elfeed.md)
+* [Home](./)
+* [Elfeed](./Elfeed.md)
