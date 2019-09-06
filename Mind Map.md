@@ -5,7 +5,7 @@
 ## Requirements
 
 You will need to install graphviz on your system, and then configure your
-**PATH** SYS variable and point it to the `.\graphviz\bin` folder. 
+**PATH** [variable](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) and point it to your `/graphviz/bin` folder. 
 
 [Graphviz Website](https://graphviz.gitlab.io/download/)
 
@@ -13,7 +13,7 @@ Once you have installed Graphviz and updated your PATH variable you can reload
 doom env by running the following:
 
 ``` shell
-\.emacs.d\bin\doom.cmd env refresh
+.emacs.d/bin/doom.cmd env refresh
 ```
 
 Once this is complete, restart Emacs and you're ready to start writing your
@@ -21,9 +21,9 @@ first mind map.
 
 ## Creating mind maps
 
-It's really easy... Your branches will represent ORG headings, tags will be
+This is the easy part. Your branches will represent ORG headings, tags will be
 attached to your nodes and color coded by the tag name. Here's an example mind
-map you can test:
+map you can test. Simply copy and paste into a new org file.
 
 ``` org-mode
 * Data
